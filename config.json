@@ -1,0 +1,21 @@
+{
+  "brand": "كورسات د. محمد صابر",
+  "specialties": ["Internal Medicine", "Emergency Medicine", "ICU"],
+  "audience": ["Final-year medical students", "Interns", "IM/ER/ICU physicians"],
+  "language": "Egyptian Arabic + English medical terms",
+  "links": {
+    "channel": "https://t.me/saber_courses",
+    "group": "https://t.me/emergeshifts1",
+    "support": "https://t.me/salh926"
+  },
+  "schedule": {
+    "frequency_days": 2,
+    "require_human_approval_for_medical_posts": true
+  },
+  "moderation": {
+    "block_unauthorized_links": true,
+    "block_spam_forwards": true,
+    "allow_hallucinated_promos": false,
+    "banned_keywords": ["خصم", "مجاني", "ضمان", "فوز", "جائزة", "عرض محدود", "crypto", "bitcoin"]
+  }
+}
